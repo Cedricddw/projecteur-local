@@ -621,3 +621,38 @@ footer {
     transform: none;
   }
 }
+
+/* V15 — Identité naturelle */
+:root { --navy:#654633; --blue:#76533e; --light:#eee5da; --white:#fffdf9; --text:#39332e; --muted:#66594f; --border:#ded4c8; }
+html, body { background:#f7f5f0; color:var(--text); }
+.topbar, footer { background:#e6d8c8; color:#654633; border-color:#d4c2ae; }
+.brand strong { color:#987253; letter-spacing:-1px; }
+.brand strong span { color:#654633; }
+.brand em { color:#987253; }
+.navlinks a:hover, .footer-links a:hover { color:#49301f; }
+.hero { background:#f7f5f0; color:var(--text); padding:65px 0; }
+.hero h1 { color:#654633; }
+.hero h1 span { color:#987253; }
+.eyebrow, .kicker, .contact-copy .kicker { color:#76533e; }
+.hero-sub, .hero-proof, .contact-copy p, .footer-links, .footer-grid p { color:#66594f; }
+.primary { background:#76533e; color:#fff; }
+.primary:hover { background:#5b3e2d; }
+.secondary { color:#654633; border-color:#bca58e; background:transparent; }
+.secondary:hover { background:#eee5da; }
+.showcase { min-height:0; width:100%; }
+.hero-image { display:block; width:100%; height:auto; border-radius:18px; box-shadow:0 12px 32px #65463318; }
+.section, .offers, .portfolio, .contact-section { background:#f7f5f0; color:var(--text); }
+.section + .section, .contact-section { border-top:1px solid var(--border); }
+.section-intro h2, .contact-copy h2, .portfolio-card h3, .portfolio-cta h3 { color:#654633; }
+.portfolio .section-intro h2 span { color:#987253; }
+.service-grid article, .price-card, .portfolio-card, form { background:#fffdf9; border-color:var(--border); box-shadow:0 8px 24px #6546330b; }
+.price-card { border:1px solid #bca58e; }
+.portfolio .section-intro p, .portfolio-note { color:var(--muted); }
+.payment-plan { background:#eee5da; }
+.contact-note { border-color:#d4c2ae; background:#eee5da; }
+input, textarea, select { background:#f7f5f0; }
+input:focus, textarea:focus, select:focus { outline-color:#98725366; border-color:#987253; }
+form label.consent { display:flex; }
+.legal-page { width:min(900px,92%); margin:55px auto; overflow-wrap:anywhere; }
+.legal-page a { color:#76533e; text-decoration:underline; }
+@media(max-width:900px) { .hero { padding:50px 0; } .showcase { width:min(520px,100%); } }
